@@ -1,0 +1,51 @@
+# Local dependencies and generated output
+node_modules/
+web/dist/
+dist/
+build/
+coverage/
+.vite/
+*.map
+*.tsbuildinfo
+*.log
+
+# Hosting state and credentials
+.env*
+.vercel/
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+.npmrc
+
+# Research and review material
+private/
+review/
+*.sqlite*
+*.db
+*.db-*
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.parquet
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.bak
+*.tmp
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Workstation settings
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db

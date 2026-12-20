@@ -1,0 +1,51 @@
+Hospital Intelligence System | Sources and conditions | 05B.1
+Independent California hospital research. Data publisher: California Department of Health Care Access and Information (HCAI). No agency endorsement. No warranty of accuracy or completeness.
+The catalogs identify Creative Commons Attribution (CC BY). No edition or effective date was specified in the evidence examined. Follow each catalog for its licence notice. General attribution guidance at https://creativecommons.org/licenses/by/4.0/ is illustrative only.
+Changes include normalization, eligibility screens, cohort selection, CY2024 matching, ratios, weighting, decompositions, rounding, sensitivity analysis and visualization. Results are descriptive. No hospital rankings or statewide inference. Financial products may cover different reporting boundaries. Comparisons are not trends. Clinical results retain suppression and concern aggregate heart failure indicators only. Case exposure matters. No patient records.
+Preserve credit, dataset name, edition, links, licence, notices and changes on reuse. Third-party material requires separate rights. https://hcai.ca.gov/home/conditions-of-use/
+
+Hospital Annual Financial Data — Selected Data & Pivot Tables | hadr-2024.xlsx
+end dates in 2024 | 2026-10-20 extract | Selected annual margins, deficits and matched records
+https://data.ca.gov/@department-of-health-care-access-and-information/hospital-annual-financial-data-selected-data-pivot-tables
+https://data.chhs.ca.gov/dataset/ea0c8ca9-023e-46a3-b95b-b9d4ab8ec195/resource/2be133b0-7414-404c-a183-c7573f8ee18e/download/hadr-2024.xlsx
+
+California Hospital Inpatient Mortality Rates and Quality Ratings | 2016-2024-imi-results-long-view.csv
+2016-2024 | 2024 results release | 2024 heart failure exposure and rating aggregates only
+https://data.ca.gov/@department-of-health-care-access-and-information/california-hospital-inpatient-mortality-rates-and-quality-ratings
+https://data.chhs.ca.gov/dataset/05fee607-cea9-4bf1-8b53-20ca584748a3/resource/af88090e-b6f5-4f65-a7ea-d613e6569d96/download/2016-2024-imi-results-long-view.csv
+
+Licensed Healthcare Facility Listing | licensed-healthcare-facility-listing-december-31-2023.csv
+2023-12-31 | snapshot | December 2023 registry screen
+https://data.ca.gov/@department-of-health-care-access-and-information/licensed-healthcare-facility-listing
+https://data.chhs.ca.gov/dataset/59d9abe7-2664-407a-a5aa-f89a866f3381/resource/1f4f684b-3413-437a-8441-8858fd568d10/download/licensed-healthcare-facility-listing-december-31-2023.csv
+
+Licensed Healthcare Facility Listing | licensed-healthcare-facility-listing-december-31-2024.csv
+2024-12-31 | snapshot | December 2024 registry screen
+https://data.ca.gov/@department-of-health-care-access-and-information/licensed-healthcare-facility-listing
+https://data.chhs.ca.gov/dataset/59d9abe7-2664-407a-a5aa-f89a866f3381/resource/f5bc9454-325a-406f-aa72-d7b1f29d899d/download/licensed-healthcare-facility-listing-december-31-2024.csv
+
+Licensed Healthcare Facility Listing | facility-listing-data-dictionary.csv
+facility definitions | release date unknown | Field definitions and interpretation
+https://data.ca.gov/@department-of-health-care-access-and-information/licensed-healthcare-facility-listing
+https://data.chhs.ca.gov/dataset/59d9abe7-2664-407a-a5aa-f89a866f3381/resource/be3892dd-ae92-4c46-9f77-6391c69cd693/download/facility-listing-data-dictionary.csv
+
+Licensed Healthcare Facility Listing | licensed-healthcare-facility-listing-june-30-2024.csv
+2024-06-30 | snapshot | June 2024 registry screen
+https://data.ca.gov/@department-of-health-care-access-and-information/licensed-healthcare-facility-listing
+https://data.chhs.ca.gov/dataset/59d9abe7-2664-407a-a5aa-f89a866f3381/resource/5bbf6d3d-e284-47e3-b31e-397802d9f7b9/download/licensed-healthcare-facility-listing-june-30-2024.csv
+
+Hospital Annual Utilization Report & Pivot Tables | hosp24_util_data_final.xlsx
+CY2024 | final | CY2024 utilization, weighting, exposure flags and stay analysis
+https://data.ca.gov/@department-of-health-care-access-and-information/hospital-annual-utilization-report-pivot-tables
+https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/e4f70066-c0ca-40f9-8f54-0ea033f900d9/download/hosp24_util_data_final.xlsx
+
+Hospital Quarterly Financial & Utilization Report — Sum of Four Quarters | 2024_r4_q4.xlsx
+ending 20244 | 2025-04-28 extract | Four-quarter comparison, loss and ownership sensitivity
+https://data.ca.gov/@department-of-health-care-access-and-information/hospital-quarterly-financial-utilization-report-sum-of-four-quarters
+https://data.chhs.ca.gov/dataset/4f757519-b1a4-49f8-9dfa-b4d95e20f8ed/resource/ec8ec509-e5c6-47c4-9634-47e4b921efaa/download/2024_r4_q4.xlsx
+
+Related documents (citation only, excluded from release)
+2024_aur_hosp_form.pdf | https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/d032d056-21db-432d-b55b-cb560c6911d0/download/2024_aur_hosp_form.pdf
+2024_aur_hosp_instruct.pdf | https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/67e29d7f-a3b4-44ad-90b3-936959f99fff/download/2024_aur_hosp_instruct.pdf
+
+Facility and filing identifiers are retained. These results are not anonymous. Screening flags are descriptive research prompts and establish neither performance nor clinical quality nor compliance. Financial thresholds are exploratory and do not establish error or misconduct.
