@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="t d">
+<title id="t">Which pairs cross zero?</title>
+<desc id="d">Absolute margin differences for seven pairs. A, C and D reverse sign. Synthetic demonstration data — not actual hospital observations.</desc>
+<rect x="0.000" y="0.000" width="960.000" height="540.000" fill="#FFF9F5"/>
+<rect x="0.000" y="0.000" width="960.000" height="6.000" fill="#811641"/>
+<text x="36.000" y="40.000" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#811641" text-anchor="start">Synthetic demonstration data — not actual hospital observations.</text>
+<text x="36.000" y="87.000" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#361F28" text-anchor="start">Which pairs cross zero?</text>
+<line x1="36.000" y1="470.000" x2="924.000" y2="470.000" stroke="#E2D6D3" />
+<text x="36.000" y="121.000" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#69535C" text-anchor="start">Pair</text>
+<text x="175.000" y="121.000" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#69535C" text-anchor="start">Absolute margin gap in percentage points</text>
+<text x="790.000" y="121.000" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#69535C" text-anchor="start">Opposite signs</text>
+<line x1="175.000" y1="141.000" x2="175.000" y2="434.000" stroke="#69535C" />
+<text x="175.000" y="456.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="middle">0</text>
+<line x1="240.000" y1="141.000" x2="240.000" y2="434.000" stroke="#E2D6D3" />
+<text x="240.000" y="456.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="middle">1</text>
+<line x1="305.000" y1="141.000" x2="305.000" y2="434.000" stroke="#E2D6D3" />
+<text x="305.000" y="456.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="middle">2</text>
+<line x1="370.000" y1="141.000" x2="370.000" y2="434.000" stroke="#E2D6D3" />
+<text x="370.000" y="456.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="middle">3</text>
+<line x1="435.000" y1="141.000" x2="435.000" y2="434.000" stroke="#E2D6D3" />
+<text x="435.000" y="456.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="middle">4</text>
+<line x1="500.000" y1="141.000" x2="500.000" y2="434.000" stroke="#69535C" stroke-dasharray="5 4"/>
+<text x="500.000" y="456.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="middle">5</text>
+<line x1="565.000" y1="141.000" x2="565.000" y2="434.000" stroke="#E2D6D3" />
+<text x="565.000" y="456.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="middle">6</text>
+<line x1="630.000" y1="141.000" x2="630.000" y2="434.000" stroke="#E2D6D3" />
+<text x="630.000" y="456.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="middle">7</text>
+<line x1="695.000" y1="141.000" x2="695.000" y2="434.000" stroke="#E2D6D3" />
+<text x="695.000" y="456.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="middle">8</text>
+<text x="36.000" y="164.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#361F28" text-anchor="start">DEMO_B</text>
+<rect x="175.000" y="148.000" width="520.000" height="20.000" fill="#265868"/>
+<text x="705.000" y="164.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#265868" text-anchor="start">8.0</text>
+<text x="790.000" y="164.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#265868" text-anchor="start">No</text>
+<text x="36.000" y="206.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#361F28" text-anchor="start">DEMO_C</text>
+<rect x="175.000" y="190.000" width="325.000" height="20.000" fill="#811641"/>
+<text x="510.000" y="206.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#811641" text-anchor="start">5.0</text>
+<text x="790.000" y="206.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#811641" text-anchor="start">Yes</text>
+<text x="36.000" y="248.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#361F28" text-anchor="start">DEMO_D</text>
+<rect x="175.000" y="232.000" width="130.000" height="20.000" fill="#811641"/>
+<text x="315.000" y="248.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#811641" text-anchor="start">2.0</text>
+<text x="790.000" y="248.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#811641" text-anchor="start">Yes</text>
+<text x="36.000" y="290.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#361F28" text-anchor="start">DEMO_G</text>
+<rect x="175.000" y="274.000" width="130.000" height="20.000" fill="#265868"/>
+<text x="315.000" y="290.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#265868" text-anchor="start">2.0</text>
+<text x="790.000" y="290.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#265868" text-anchor="start">No</text>
+<text x="36.000" y="332.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#361F28" text-anchor="start">DEMO_E</text>
+<rect x="175.000" y="316.000" width="65.000" height="20.000" fill="#265868"/>
+<text x="250.000" y="332.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#265868" text-anchor="start">1.0</text>
+<text x="790.000" y="332.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#265868" text-anchor="start">No</text>
+<text x="36.000" y="374.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#361F28" text-anchor="start">DEMO_F</text>
+<rect x="175.000" y="358.000" width="32.500" height="20.000" fill="#265868"/>
+<text x="217.500" y="374.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#265868" text-anchor="start">0.5</text>
+<text x="790.000" y="374.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#265868" text-anchor="start">No</text>
+<text x="36.000" y="416.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#361F28" text-anchor="start">DEMO_A</text>
+<rect x="175.000" y="400.000" width="26.000" height="20.000" fill="#811641"/>
+<text x="211.000" y="416.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#811641" text-anchor="start">0.4</text>
+<text x="790.000" y="416.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#811641" text-anchor="start">Yes</text>
+<text x="36.000" y="511.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#361F28" text-anchor="start">Only B exceeds 5 pp. C lands on the cutoff. A changes sign with a gap of just 0.4 pp.</text>
+</svg>

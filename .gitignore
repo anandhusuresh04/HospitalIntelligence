@@ -39,6 +39,7 @@ review/
 *.bak
 *.tmp
 __pycache__/
+.ipynb_checkpoints/
 *.py[cod]
 .venv/
 venv/

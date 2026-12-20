@@ -8,13 +8,32 @@ California’s annual financial disclosures showed **41 operating losses**. The 
 
 The totals differ by one. **Eleven pairs changed sign.** Six went from loss to surplus and five went the other way when I switched reporting products. Counting losses alone hid almost all the disagreement.
 
+[Research findings](docs/analytical-findings.md) · [Run the analysis](analysis/README.md) · [Python](analysis/decomposition.py) · [SQL](analysis/sql/03_agreement.sql) · [Executed notebook](analysis/when-reports-disagree.ipynb)
+
+[Methodology](docs/methodology.md) · [Statistical experiments](docs/statistical-experiments.md) · [Application gallery](docs/gallery.md) · [Architecture](docs/architecture.md)
+
 ![Reporting Observatory showing four discrepancy thresholds, matched loss frequencies, component offsets and the effect of changing coverage](docs/screenshots/reporting.jpg)
 
 *Reporting Observatory · Local desktop application. The chart compares filings for the same year. Neither product serves as the ground truth.*
 
-[Explore the findings](docs/analytical-findings.md) · [See the application](docs/gallery.md) · [Follow the methods](docs/methodology.md) · [Build the frontend](docs/setup.md)
+## Try the methods in Python and SQLite
 
-> **Private review edition** · This repository contains the React frontend, design assets, notices and research documentation. The analytical service, database and record-level evidence remain separate. There is no public demo.
+**Synthetic demonstration data — not actual hospital observations.** From the repository root, run the investigation and its tests with Python 3.10+ and SQLite 3.37+. Both commands use the standard library.
+
+```sh
+python -B -X utf8 -m analysis
+python -B -X utf8 -m unittest discover -s analysis/tests -v
+```
+
+Start with [the filing audit](analysis/sql/02_eligibility.sql). A repeated copy and a contradictory filing require different decisions. Then compare [strict screens](analysis/agreement.py) with sign changes. The [six-order waterfall](analysis/README.md#what-offsets-within-a-filing) shows how two large contributions can nearly cancel.
+
+| Material | What you can do here | What stays separate |
+| --- | --- | --- |
+| California research | Inspect validated findings, definitions and genuine application captures | Recomputing results requires the governed data, pipeline and evidence registers. |
+| [Synthetic examples](analysis/README.md) | Run Python and SQL, inspect the executed notebook and test mathematical properties offline | The fictional examples cannot reproduce California estimates. |
+| [React frontend](docs/setup.md) | Inspect the code and build static assets with the locked dependencies | Interactive results require a private same-origin service. |
+
+**Private review edition.** External sharing of the source, findings and images remains subject to clearance. There is no public demo.
 
 ## The question behind the application
 

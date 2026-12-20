@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="t d">
+<title id="t">How a two-point gap hides offsetting changes</title>
+<desc id="d">DEMO_G. Annual margin plus averaged contributions reconciles to the four-quarter margin. Synthetic demonstration data — not actual hospital observations.</desc>
+<rect x="0.000" y="0.000" width="960.000" height="540.000" fill="#FFF9F5"/>
+<rect x="0.000" y="0.000" width="960.000" height="6.000" fill="#811641"/>
+<text x="36.000" y="40.000" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#811641" text-anchor="start">Synthetic demonstration data — not actual hospital observations.</text>
+<text x="36.000" y="87.000" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#361F28" text-anchor="start">How a two-point gap hides offsetting changes</text>
+<line x1="36.000" y1="470.000" x2="924.000" y2="470.000" stroke="#E2D6D3" />
+<text x="36.000" y="119.000" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#69535C" text-anchor="start">DEMO_G   /   Operating margin (%) and contributions (pp) averaged across six orders</text>
+<line x1="92.000" y1="418.000" x2="921.000" y2="418.000" stroke="#69535C" />
+<text x="76.000" y="424.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="end">0%</text>
+<line x1="92.000" y1="375.000" x2="921.000" y2="375.000" stroke="#E2D6D3" />
+<text x="76.000" y="381.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="end">5%</text>
+<line x1="92.000" y1="332.000" x2="921.000" y2="332.000" stroke="#E2D6D3" />
+<text x="76.000" y="338.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="end">10%</text>
+<line x1="92.000" y1="289.000" x2="921.000" y2="289.000" stroke="#E2D6D3" />
+<text x="76.000" y="295.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="end">15%</text>
+<line x1="92.000" y1="246.000" x2="921.000" y2="246.000" stroke="#E2D6D3" />
+<text x="76.000" y="252.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="end">20%</text>
+<line x1="92.000" y1="203.000" x2="921.000" y2="203.000" stroke="#E2D6D3" />
+<text x="76.000" y="209.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="end">25%</text>
+<line x1="92.000" y1="160.000" x2="921.000" y2="160.000" stroke="#E2D6D3" />
+<text x="76.000" y="166.000" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#69535C" text-anchor="end">30%</text>
+<rect x="118.000" y="332.000" width="118.000" height="86.000" fill="#361F28"/>
+<line x1="236.000" y1="332.000" x2="281.000" y2="332.000" stroke="#361F28" stroke-dasharray="4 3"/>
+<text x="177.000" y="321.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#361F28" text-anchor="middle">10.00%</text>
+<text x="177.000" y="450.000" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#361F28" text-anchor="middle">Annual</text>
+<rect x="281.000" y="195.014" width="118.000" height="136.986" fill="#811641"/>
+<line x1="399.000" y1="195.014" x2="444.000" y2="195.014" stroke="#361F28" stroke-dasharray="4 3"/>
+<text x="340.000" y="184.014" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#811641" text-anchor="middle">+15.93 pp</text>
+<text x="340.000" y="450.000" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#361F28" text-anchor="middle">Net revenue</text>
+<rect x="444.000" y="160.410" width="118.000" height="34.605" fill="#811641"/>
+<line x1="562.000" y1="160.410" x2="607.000" y2="160.410" stroke="#361F28" stroke-dasharray="4 3"/>
+<text x="503.000" y="149.410" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#811641" text-anchor="middle">+4.02 pp</text>
+<text x="503.000" y="450.000" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#361F28" text-anchor="middle">Other revenue</text>
+<rect x="607.000" y="160.410" width="118.000" height="154.390" fill="#265868"/>
+<line x1="725.000" y1="314.800" x2="770.000" y2="314.800" stroke="#361F28" stroke-dasharray="4 3"/>
+<text x="666.000" y="149.410" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#265868" text-anchor="middle">-17.95 pp</text>
+<text x="666.000" y="450.000" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#361F28" text-anchor="middle">Expenses</text>
+<rect x="770.000" y="314.800" width="118.000" height="103.200" fill="#361F28"/>
+<text x="829.000" y="303.800" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#361F28" text-anchor="middle">12.00%</text>
+<text x="829.000" y="450.000" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#361F28" text-anchor="middle">Four quarters</text>
+<text x="36.000" y="511.000" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#361F28" text-anchor="start">Gross movement 37.90 pp   ·   Net change +2.00 pp   ·   Cancellation 94.72%</text>
+</svg>

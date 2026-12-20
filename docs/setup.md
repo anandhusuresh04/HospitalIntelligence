@@ -2,6 +2,8 @@
 
 [Project overview](../README.md) · [Architecture](architecture.md) · [Verification scope](validation.md)
 
+For the standalone Python and SQLite exercise, follow the [analytical guide](../analysis/README.md). No frontend setup is needed for that exercise.
+
 ## Prerequisites
 
 Use Node.js and npm in a clean working copy. The locked Vite version specifies Node `^20.19.0 || >=22.12.0`. Choose a maintained compatible release and record the exact toolchain used. The project has no exact npm engine pin.
@@ -27,4 +29,4 @@ The static output contains the browser application, styles, visual assets and no
 
 The client requires a secure browser context and a separately authorized, same-origin service at `/api/index`. A GET establishes or checks the session. POST requests require bound session and request information. A static file server alone cannot supply these responses. The full local application's query transport differs from this interface.
 
-This repository supports inspection and a frontend build. Reproducing the research requires the original source editions, eligibility rules, Python processing code, SQLite release and evidence registers. None is distributed here. There is no sample-data bypass, Python installation step or automatic deployment workflow.
+Reproducing the California research requires the original source editions, governed processing code, SQLite release and evidence registers. Those materials remain separate. The synthetic exercise has no connection to the application, and the frontend has no sample-data bypass or automatic deployment workflow.
