@@ -10,18 +10,10 @@ Python preserved each source edition, worksheet and row position. The loader dis
 
 The engineering database separates source metadata, staged rows, dated snapshots, reporting entities, domain records and eligibility decisions. A source digest plus worksheet and ordinal locates evidence across a fixed release. An internal row number alone has no meaning across products.
 
-```mermaid
-flowchart TD
-  S[Source digest and row locator] --> N[Typed observation]
-  N --> M{Eligible for this measure?}
-  M -->|No or unresolved| H[Preserve reason and lineage]
-  M -->|Yes| V[Eligible view]
-  R[Licence snapshots and service evidence] --> C[Cohort membership]
-  V --> Q[Select named measure and cohort]
-  C --> Q
-  Q --> D[Check denominator and report grain]
-  D --> O[Summary or matched comparison]
-```
+1. Record the source digest and row location, then parse the observation.
+2. Check eligibility for the specific measure. Keep the reason and source for excluded or unresolved rows.
+3. Combine eligible observations with cohort membership based on licence snapshots and service evidence.
+4. Verify the denominator and reporting unit before calculating a summary or matching filings.
 
 ## Reconcile the population
 
@@ -74,14 +66,10 @@ For each bed group, let `p` be its fraction of sites, `w` its fraction of licens
 
 Define `f(N, O, E) = 100 × (1 − E / (N + O))` for net patient revenue, other operating revenue and operating expenses. Start with the annual values and substitute the four-quarter values.
 
-```mermaid
-flowchart LR
-  A[Annual inputs] --> B[Choose an order]
-  B --> C[Replace one component at a time]
-  C --> D[Record each change in margin]
-  D --> E[Average each term across six orders]
-  E --> F[Check sum against the paired gap]
-```
+1. Start with annual inputs and replace one component at a time.
+2. Record each change in margin for every replacement order.
+3. Average each component’s contribution across all six orders.
+4. Check that the contributions sum to the paired margin difference.
 
 Each intermediate revenue denominator must be positive. For each pair, sum the absolute contributions to obtain gross movement. Separately take the absolute value of their signed sum. Across pairs, cancellation is `100 × (1 − sum of absolute pair gaps / sum of gross movements)`. Taking absolute values within each pair prevents one hospital’s net gap from cancelling another’s.
 

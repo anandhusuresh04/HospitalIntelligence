@@ -27,7 +27,19 @@ Browser routing disabled ordinary HTTP caching. Machine load and operating-syste
 ## Interface and release scope
 
 - **Optimized local application.** Saved browser runs covered all nine destinations. The 39 desktop layout checks examined document width, overlap, text bounds and overflow. All 41 Laboratory settings were exercised and each experiment restored its baseline. Selected keyboard, delayed-response, invalidation and error paths were checked. This coverage is partial and carries no accessibility certification.
-- **Earlier private hosting candidate.** A local browser smoke test used a request bridge. It did not measure a cloud deployment.
-- **Revised frontend.** Package contents were checked against the supplied inventory. Revised wording and the private candidate’s previously edited static bundle still require a fresh build and browser comparison before hosting. The historical local screenshots are separate evidence.
+
+## Public deployment checks
+
+The production release of the [Hospital Intelligence System](https://hospitalintelligence.vercel.app) was checked against the accepted research outputs. These results describe the release checks, not ongoing monitoring.
+
+| Check | Recorded outcome |
+| --- | --- |
+| Analytical responses | 815 of 815 matched the reference results |
+| Financial comparisons | All 119 matched pairs verified |
+| Responsive interface | 27 checks across nine destinations and three viewport sizes passed |
+| Laboratory | 12 experiments covering 41 settings |
+| Access | Anonymous application access worked and all 68 tested private-file paths were blocked |
+
+The reference comparisons check consistency with the accepted implementation. They do not independently establish the accuracy of the original filings. Earlier local browser tests and the gallery document separate builds.
 
 No installation, new browser benchmark or research pipeline run was part of preparing this source edition.

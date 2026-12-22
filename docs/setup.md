@@ -1,5 +1,7 @@
 # Building the frontend
 
+[Use the public application](https://hospitalintelligence.vercel.app) to explore the California results without installing anything. The instructions below build only the frontend. The production API and its data are deployed separately from this repository.
+
 [Project overview](../README.md) · [Architecture](architecture.md) · [Verification scope](validation.md)
 
 For the standalone Python and SQLite exercise, follow the [analytical guide](../analysis/README.md). No frontend setup is needed for that exercise.

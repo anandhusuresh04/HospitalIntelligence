@@ -2,29 +2,19 @@
 
 [Project overview](../README.md) · [Build instructions](setup.md) · [Validation](validation.md)
 
-## Two application boundaries
+## From source reports to the live app
 
-```mermaid
-flowchart TB
-  subgraph Local research environment
-    A[Python ingestion and checks] --> B[SQLite release]
-    B --> C[Named queries and accepted results]
-    C --> D[Windows read-only service]
-    D --> E[Local interface shown in gallery]
-  end
-  subgraph Separate private candidate
-    F[Restricted snapshot] --> G[Python API]
-  end
-  subgraph Repository
-    H[React and TypeScript client] --> I[ECharts and evidence panels]
-    J[Design tokens and font assets] --> I
-  end
-  G -. Same-origin API required .-> H
-```
+![California HCAI reports pass through Python checks and SQLite eligibility rules. A read-only snapshot powers the Python API and React charts on Vercel.](architecture.svg)
+
+The [public application](https://hospitalintelligence.vercel.app) serves a React and TypeScript interface and a Python ASGI function from one Vercel project. The function uses a fixed, read-only SQLite snapshot and supporting CSV and JSON files. The browser receives scoped analytical responses. A data update requires a new release.
+
+## Local research edition
 
 The local application reads an authenticated release, research results and evidence registers. Its Windows service uses Uvicorn and a local query endpoint. File leases, directory notifications and release checks guard access to the protected input tree. A change can end the session. The local service can inspect a selected eligible utilization record under narrowly scoped permissions.
 
-The separate hosting candidate uses a smaller private snapshot and a different API. Its integrity checks cannot reproduce the Windows file-watch mechanism. It withholds native drill-down, unrestricted facility search and narrative evidence detail. Restricted projections can still carry institutional identifiers. No backend or snapshot is included here.
+## Public edition and repository
+
+The hosted service uses a different API from the local edition. Its integrity checks cannot reproduce the Windows file-watch mechanism. It withholds native drill-down, unrestricted facility search and narrative evidence detail. Restricted projections can still carry institutional identifiers. No backend or snapshot is included here.
 
 ## Follow a request in this repository
 

@@ -1,5 +1,9 @@
 # Hospital Intelligence System
 
+**[Open the live application](https://hospitalintelligence.vercel.app)** · [Compare reports](https://hospitalintelligence.vercel.app/reporting) · [Explore bed use](https://hospitalintelligence.vercel.app/operations) · [Run an experiment](https://hospitalintelligence.vercel.app/laboratory)
+
+Independent research into California hospital operations, finances and clinical outcomes in 2024. Explore the selected study groups, change an assumption and inspect the evidence behind each result.
+
 **Anandhu Suresh** · Data Analyst  |  [Portfolio](https://anandhusuresh.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/anandhu-suresh-in/) · [GitHub](https://github.com/anandhusuresh04) · [Email](mailto:anandhu.suresh.dev@gmail.com)
 
 ## How often do two reports disagree about the same hospital?
@@ -31,9 +35,9 @@ Start with [the filing audit](analysis/sql/02_eligibility.sql). A repeated copy 
 | --- | --- | --- |
 | California research | Inspect validated findings, definitions and genuine application captures | Recomputing results requires the governed data, pipeline and evidence registers. |
 | [Synthetic examples](analysis/README.md) | Run Python and SQL, inspect the executed notebook and test mathematical properties offline | The fictional examples cannot reproduce California estimates. |
-| [React frontend](docs/setup.md) | Inspect the code and build static assets with the locked dependencies | Interactive results require a private same-origin service. |
+| [React frontend](docs/setup.md) | Inspect the code and build static assets with the locked dependencies | Interactive results require the separately deployed same-origin API. |
 
-**Private review edition.** External sharing of the source, findings and images remains subject to clearance. There is no public demo.
+**Research scope.** The public app displays selected results. The repository excludes the production backend, research databases and credentials. The findings apply to the defined study groups and do not support clinical decisions or hospital rankings.
 
 ## The question behind the application
 
@@ -68,7 +72,7 @@ I selected the California Department of Health Care Access and Information (HCAI
 
 ## A guided investigation
 
-The local application has nine destinations. Start with a research story, inspect its denominator and use **Verify** to see the evidence behind the current result.
+The [live application](https://hospitalintelligence.vercel.app) has nine destinations. The gallery shows the local research edition. Start with a research story, inspect its denominator and use **Verify** to see the evidence behind the current result.
 
 | Destination | What to investigate |
 | --- | --- |
@@ -79,7 +83,7 @@ The local application has nine destinations. Start with a research story, inspec
 | Reporting Observatory | Separate gap size from sign, inspect component attribution and change the reporting population. |
 | Investigation Laboratory | Change one assumption in a registered comparison, then restore the baseline. |
 | Clinical Observatory | Examine case exposure and compare published heart-failure rates with rating categories in aggregate. |
-| Facility and Source-Record Inspection | Trace an eligible utilization flag in the authorized local edition. The restricted candidate withholds native records and facility search. |
+| Facility Inspection | Review operational flags. Only the local research edition permits selected source-record inspection. The public app disables native records and unrestricted facility search. |
 | Research and Evidence Library | Browse methods, findings and source metadata. Access to narrative details depends on the edition. |
 
 The [Laboratory guide](docs/statistical-experiments.md) maps **12 experiments and 41 settings**, including the baselines. One example asks whether the apparent ownership contrast survives the omission of extreme margins.
@@ -88,19 +92,11 @@ The [Laboratory guide](docs/statistical-experiments.md) maps **12 experiments an
 
 ## Engineering and verification
 
-```mermaid
-flowchart LR
-  A[HCAI files] --> B[Python staging]
-  B --> C[SQLite eligibility views]
-  C --> D[Validated analyses]
-  D --> E[Private service]
-  E -->|Scoped results| F[React and ECharts]
-  subgraph Repository
-    F
-    G[Design and notices]
-    G --> F
-  end
-```
+![California HCAI reports pass through Python checks and SQLite eligibility rules. A read-only snapshot powers the Python API and React charts on Vercel.](docs/architecture.svg)
+
+**Public deployment.** Vercel serves the React frontend and Python API together. The API reads a fixed SQLite snapshot and supporting tables. Production checks matched all 815 reference responses and covered 119 filing pairs and 27 layout checks across nine destinations. [Verification details](docs/validation.md)
+
+**Local benchmarks.** The following timings describe the Windows research edition only.
 
 The optimized Windows application authenticates protected files at startup and watches them throughout the session. In recorded local Chrome runs, median warm navigation fell from **1,551 ms to 163 ms**. Service preparation took longer. [Validation and performance](docs/validation.md) explains the timing method, the slower Reporting route and the limits of the small test.
 
